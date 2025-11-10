@@ -1,0 +1,5 @@
+[registries.fake-private-git]
+index = "https://github.com/updatecli-test/fake-cargo-registry.git"
+
+[registries.fake-private-http]
+index = "https://github.com/updatecli-test/fake-cargo-registry.git"
